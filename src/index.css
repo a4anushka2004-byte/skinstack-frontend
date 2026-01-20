@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* ---------- GLOBAL THEME ---------- */
+:root {
+  --bg-primary: #0b1220;
+  --bg-secondary: #0f172a;
+  --bg-card: #111827;
+
+  --text-primary: #e5e7eb;
+  --text-secondary: #94a3b8;
+
+  --accent-blue: #1e88ff;
+  --accent-warning: #f59e0b;
+  --accent-danger: #ef4444;
+}
+
+/* ---------- BASE STYLES ---------- */
+html, body {
+  height: 100%;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+#root {
+  height: 100%;
+}
